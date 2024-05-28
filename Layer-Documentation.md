@@ -1,5 +1,5 @@
 
-## Setting_The_Context
+## Setting The Context
 
 --------
 
@@ -65,8 +65,6 @@ This map estimates population numbers per 10,000 m^2^ grid cell. It provides a m
 
 _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
 
-_Bondarenko M., Kerr D., Sorichetta A., and Tatem, A.J. 2020. Census/projection-disaggregated gridded population datasets for 189 countries in 2020 using Built-Settlement Growth Model (BSGM) outputs. WorldPop, University of Southampton, UK. doi:10.5258/SOTON/WP00684_
-
 --------
 
 ### Population Distribution By Age And Sex (Chart Only)
@@ -118,7 +116,7 @@ _Chi, Guanghua, Han Fang, Sourav Chatterjee, and Joshua E. Blumenstock. 2022. �
 
 ----------------
 
-## Economic_Activity
+## Economic Activity
 
 --------
 
@@ -360,7 +358,7 @@ Using a proximity analysis along the existing road network, this map identifies 
 #### Source data citation
 _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
-## Climate_Conditions
+## Climate Conditions
 
 --------
 
@@ -497,7 +495,7 @@ Loss of forest areas and wetlands in urban catchments contributes to a reduction
 #### Source data citation
 _Hansen, M. C., P. V. Potapov, R. Moore, M. Hancher, S. A. Turubanova, A. Tyukavina, D. Thau, et al. 2013. “High-Resolution Global Maps of 21st-Century Forest Cover Change.” Science 342 (6160): 850–53. https://doi.org/10.1126/science.1244693._
 
-## Risk_Identification
+## Risk Identification
 
 --------
 
